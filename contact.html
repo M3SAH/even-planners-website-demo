@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us | Grand Events Specialists</title>
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,400,0,0" />
+    
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="inner-page">
+
+    <header class="header scrolled" id="header">
+        <div class="container nav-container">
+            <a href="index.html" class="logo">Grand Events<span>.</span></a>
+            <nav class="nav">
+                <ul class="nav-list">
+                    <li><a href="index.html" class="nav-link">Home</a></li>
+                    <li><a href="about.html" class="nav-link">About</a></li>
+                    <li><a href="services.html" class="nav-link">Services</a></li>
+                    <li><a href="portfolio.html" class="nav-link">Portfolio</a></li>
+                    <li><a href="contact.html" class="nav-link active">Contact</a></li>
+                </ul>
+            </nav>
+            <div class="hamburger" id="hamburger">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </div>
+    </header>
+
+    <div class="page-header">
+        <div class="container text-center">
+            <h1>Contact & Booking</h1>
+            <p>Let's start planning something unforgettable.</p>
+        </div>
+    </div>
+
+    <section class="contact section">
+        <div class="container">
+            <div class="contact-wrapper">
+                <div class="contact-info animate-up">
+                    <h3>Get in Touch</h3>
+                    <p>Ready to discuss your event? Reach out to us directly or fill out the form.</p>
+                    
+                    <div class="info-item">
+                        <span class="material-symbols-outlined info-icon">location_on</span>
+                        <p>Lusaka, Zambia<br><small>(Ask about our Lusaka South Garden Venue)</small></p>
+                    </div>
+                    <div class="info-item">
+                        <span class="material-symbols-outlined info-icon">call</span>
+                        <p>0954549882<br>0977447847</p>
+                    </div>
+                    <div class="info-item">
+                        <span class="material-symbols-outlined info-icon">mail</span>
+                        <p>bookings@grandevents.co.zm</p>
+                    </div>
+                </div>
+
+                <div class="contact-form-container animate-up">
+                    <form id="booking-form" class="contact-form">
+                        <div class="form-group">
+                            <label for="name">Full Name</label>
+                            <input type="text" id="name" required placeholder="Your Name">
+                        </div>
+                        <div class="form-group">
+                            <label for="phone">Phone / WhatsApp Number</label>
+                            <input type="tel" id="phone" required placeholder="e.g. +260 977 447 847">
+                        </div>
+                        <div class="form-group">
+                            <label for="event-type">Event Type</label>
+                            <select id="event-type" required>
+                                <option value="" disabled selected>Select Event...</option>
+                                <option value="Wedding">Wedding</option>
+                                <option value="Kitchen Party">Kitchen Party</option>
+                                <option value="Corporate">Corporate Event</option>
+                                <option value="Birthday">Birthday Party</option>
+                                <option value="Funeral">Funeral & Memorial</option>
+                                <option value="Other">Other</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label for="date">Event Date</label>
+                            <input type="date" id="date" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="guests">Estimated Number of Guests</label>
+                            <input type="number" id="guests" required placeholder="e.g. 150">
+                        </div>
+                        <button type="submit" class="btn btn-primary btn-block">Plan Your Event</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container footer-content">
+            <div class="footer-brand">
+                <h3>Grand Events Specialists</h3>
+                <p>Delivering unforgettable experiences for weddings, corporate functions, and private celebrations.</p>
+            </div>
+            <div class="footer-links">
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="services.html">Services</a></li>
+                    <li><a href="portfolio.html">Portfolio</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </div>
+            <div class="footer-social">
+                <h4>Connect With Us</h4>
+                <div class="social-icons">
+                    <a href="#" target="_blank"><span class="material-symbols-outlined">thumb_up</span> Facebook</a>
+                    <a href="https://wa.me/260954549882" target="_blank"><span class="material-symbols-outlined">chat</span> WhatsApp</a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Grand Events Specialists. All Rights Reserved. Lusaka, Zambia.</p>
+        </div>
+    </footer>
+
+    <a href="https://wa.me/260954549882" class="whatsapp-float" target="_blank" title="Chat on WhatsApp">
+        <span class="material-symbols-outlined">chat</span>
+    </a>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
